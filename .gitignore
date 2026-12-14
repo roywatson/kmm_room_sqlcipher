@@ -1,0 +1,33 @@
+# OS / IDE
+.DS_Store
+*.iml
+.idea/
+.kotlin/
+.fleet/
+
+# Gradle / Android
+.gradle/
+**/build/
+!**/src/**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built by ./gradlew publishConsumerArtifacts
+kmm_room_sqlcipher_library/swift/PetLogKit/PetLogKit.xcframework/
+
+# Xcode
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Office lock files
+~$*

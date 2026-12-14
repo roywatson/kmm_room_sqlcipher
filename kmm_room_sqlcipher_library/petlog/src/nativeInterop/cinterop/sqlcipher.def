@@ -1,0 +1,16 @@
+# Kotlin/Native binding to SQLCipher's C API (sqlite3.h from the official SQLCipher.xcframework).
+# The header directory is supplied by petlog/build.gradle.kts. No linker options on purpose: the
+# consuming iOS app links SQLCipher.framework, and it must never link the system libsqlite3.
+package = sqlcipher
+headers = sqlite3.h
+headerFilter = sqlite3.h
+compilerOpts = -DSQLITE_HAS_CODEC
+# Keep raw pointers for these: SQL is passed as UTF-16 and the key as a zeroable byte buffer.
+noStringConversion = sqlite3_prepare16_v2 sqlite3_key_v2
+
+---
+
+// SQLITE_TRANSIENT is a cast macro that cinterop cannot express directly.
+static inline sqlite3_destructor_type petlog_sqlite_transient(void) {
+    return SQLITE_TRANSIENT;
+}

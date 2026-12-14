@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Pet Log</string>
+
+    <!-- Unlock -->
+    <string name="unlock_title_create">Create your vault</string>
+    <string name="unlock_title_unlock">Unlock your vault</string>
+    <string name="unlock_subtitle_create">Choose a passphrase of at least %1$d characters. It can\'t be recovered, so keep it safe.</string>
+    <string name="unlock_subtitle_unlock">Your pet log is encrypted on this device.</string>
+    <string name="passphrase">Passphrase</string>
+    <string name="confirm_passphrase">Confirm passphrase</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="create_vault">Create vault</string>
+    <string name="unlock">Unlock</string>
+    <string name="forgot_passphrase">Forgot passphrase?</string>
+    <string name="error_passphrase_too_short">Use at least %1$d characters.</string>
+    <string name="error_passphrases_differ">The passphrases don\'t match.</string>
+    <string name="error_wrong_passphrase">Wrong passphrase.</string>
+    <string name="error_locked_out">Too many attempts. Try again in %1$d s.</string>
+    <string name="error_key_unavailable">This device\'s key is gone, so the vault can\'t be opened. Erase it to start over.</string>
+    <string name="error_may_be_damaged">If you\'re sure the passphrase is right, the database file may be damaged.</string>
+    <string name="error_already_exists">A vault already exists on this device.</string>
+    <string name="error_no_vault">There is no vault on this device.</string>
+    <string name="error_already_unlocked">The vault is already open.</string>
+    <string name="error_metadata_unreadable">The vault can\'t be read right now. Make sure the device is unlocked and try again.</string>
+    <string name="error_metadata_unsupported">This vault was made by a newer version of the app, or its settings file is damaged. Update the app; if that doesn\'t help, the vault can only be erased.</string>
+    <string name="error_database_missing">The vault\'s database file is missing. Erase the vault to start over.</string>
+    <string name="error_key_busy">This device\'s secure key store isn\'t available right now. Please try again.</string>
+    <string name="error_encryption_unavailable">This version of the app can\'t encrypt data, so the vault was not opened.</string>
+    <string name="error_storage_failed">The vault\'s files couldn\'t be read or written. Please try again.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="erase_title">Erase vault?</string>
+    <string name="erase_message">This permanently deletes every pet in the log. There is no way to recover a forgotten passphrase.</string>
+    <string name="erase">Erase</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Pets -->
+    <string name="pets_title">My pets</string>
+    <string name="lock">Lock</string>
+    <string name="add_pet">Add pet</string>
+    <string name="no_pets">No pets yet. Tap + to add one.</string>
+    <string name="pet_summary">%1$s · %2$s · %3$d yr</string>
+    <string name="delete_pet">Delete %1$s</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete">Delete</string>
+    <string name="error_pet_not_found">This pet no longer exists, so your changes can\'t be saved.</string>
+    <string name="error_load_failed">The pet log couldn\'t be read.</string>
+    <string name="retry">Retry</string>
+    <string name="error_storage">The pet log couldn\'t be read or saved. Please try again.</string>
+
+    <!-- Editor -->
+    <string name="new_pet">New pet</string>
+    <string name="edit_pet">Edit pet</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="field_name">Name</string>
+    <string name="field_age">Age (years)</string>
+    <string name="field_color">Color</string>
+    <string name="field_species">Species</string>
+    <string name="field_note">Note (optional)</string>
+    <string name="error_required">Required</string>
+    <string name="error_too_long">Too long</string>
+    <string name="error_out_of_range">Enter %1$d to %2$d</string>
+</resources>
